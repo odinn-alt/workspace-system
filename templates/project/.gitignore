@@ -1,0 +1,19 @@
+# secrets and local settings
+.env
+*.env
+*.local.json
+*.key
+*.pem
+
+# data that never goes in git
+data/
+*.db
+*.sqlite
+
+# tooling
+__pycache__/
+.venv/
+venv/
+node_modules/
+.DS_Store
+Thumbs.db
