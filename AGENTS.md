@@ -7,6 +7,7 @@ paths with a username, IPs, keys or emails.
 | Path | What |
 |---|---|
 | `README.md` | Front page: the four layers, the tools, credit |
+| `LICENSE`, `LICENSE-docs` | MIT for code, scripts and config; CC BY 4.0 for written docs |
 | `.github/workflows/gitleaks.yml` | Secret scan of the full history on every push and pull request; false positives go in `.gitleaksignore` |
 | `templates/project/.github/` | The same secret scan, so every new project has it on day one |
 | `global/CLAUDE.md` | The global rules file, private details removed |
