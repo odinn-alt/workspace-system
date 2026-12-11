@@ -72,3 +72,7 @@ Claude Code.
 
 Related: [homelab](https://github.com/odinn-alt/homelab) and
 [local-ai-stack](https://github.com/odinn-alt/local-ai-stack) follow this method.
+
+## License
+
+Code, scripts and config: [MIT](LICENSE). Written docs: [CC BY 4.0](LICENSE-docs).
