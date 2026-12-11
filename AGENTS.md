@@ -7,6 +7,8 @@ paths with a username, IPs, keys or emails.
 | Path | What |
 |---|---|
 | `README.md` | Front page: the four layers, the tools, credit |
+| `.github/workflows/gitleaks.yml` | Secret scan of the full history on every push and pull request; false positives go in `.gitleaksignore` |
+| `templates/project/.github/` | The same secret scan, so every new project has it on day one |
 | `global/CLAUDE.md` | The global rules file, private details removed |
 | `hub-example/` | A memory hub with two partitions of invented memories |
 | `templates/project/` | The day-one doc set; `tools/new_project.py` copies it |
