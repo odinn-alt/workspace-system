@@ -10,6 +10,7 @@
 | `docs/walkthrough.md` | Build from zero, checks after each step |
 | `docs/wiki/` | Six-page wiki |
 | `docs/worklog/` | One file per month, newest entry first |
+| `.github/workflows/gitleaks.yml` | Secret scan on every push and pull request |
 
 ## Test
 
